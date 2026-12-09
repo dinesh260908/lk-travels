@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="LK Travels — discover destinations, explore holiday packages and plan your next journey.">
+  <title>LK Travels | Discover More</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+  <div class="container nav">
+    <a class="brand" href="#home"><span class="brand-icon">LK</span><span><b>LK TRAVELS</b><small>YOUR JOURNEY, OUR PASSION</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav id="mainNav">
+      <a href="#home">Home</a><a href="#destinations">Destinations</a><a href="#packages">Packages</a>
+      <a href="#services">Services</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a>
+    </nav>
+    <button class="btn btn-small" data-scroll="#booking">Book a Trip <span>↗</span></button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-bg"></div><div class="container hero-inner">
+    <div class="hero-copy">
+      <span class="eyebrow light">TRAVEL BEYOND THE ORDINARY</span>
+      <h1>Collect moments.<br><em>Not just miles.</em></h1>
+      <p>Discover extraordinary places, thoughtfully planned journeys and experiences you'll remember forever.</p>
+      <div class="hero-actions"><a class="btn" href="#packages">Explore packages <span>→</span></a><a class="link-light" href="#about">Discover our story ↗</a></div>
+    </div>
+    <div class="hero-stamp"><span>GO</span><b>WHERE<br>YOU FEEL<br>ALIVE.</b><small>LK TRAVELS</small></div>
+  </div>
+  <div class="container search-wrap">
+    <form id="quickSearch" class="search-panel">
+      <label><span>WHERE TO?</span><input id="searchDestination" placeholder="Search a destination..." list="destinationOptions"><datalist id="destinationOptions"><option>Goa</option><option>Kerala</option><option>Manali</option><option>Jaipur</option><option>Dubai</option><option>Maldives</option><option>Thailand</option><option>Singapore</option></datalist></label>
+      <label><span>TRIP TYPE</span><select id="searchType"><option value="all">Any experience</option><option value="Beach">Beach</option><option value="Adventure">Adventure</option><option value="Culture">Culture</option><option value="Family">Family</option></select></label>
+      <label><span>TRAVELLERS</span><select id="searchPeople"><option>1 Traveller</option><option selected>2 Travellers</option><option>3 Travellers</option><option>4 Travellers</option><option>5+ Travellers</option></select></label>
+      <button class="btn search-btn" type="submit">Find trips <span>→</span></button>
+    </form>
+  </div>
+</section>
+
+<section class="trust-strip"><div class="container trust-grid"><div><b>✦</b><span>Personalised itineraries</span></div><div><b>✦</b><span>Carefully selected stays</span></div><div><b>✦</b><span>Friendly travel support</span></div><div><b>✦</b><span>Memories made together</span></div></div></section>
+
+<section class="section" id="destinations"><div class="container">
+  <div class="section-head"><div><span class="eyebrow">A WORLD OF POSSIBILITIES</span><h2>Explore popular <em>destinations.</em></h2></div><p>From relaxing coastlines to vibrant cities, find a place that feels like your kind of adventure.</p></div>
+  <div class="filter-row"><div class="filters" id="destinationFilters"><button class="filter active" data-filter="All">All places</button><button class="filter" data-filter="Beach">Beach</button><button class="filter" data-filter="Adventure">Adventure</button><button class="filter" data-filter="Culture">Culture</button><button class="filter" data-filter="Family">Family</button></div><span class="result-count" id="destinationCount"></span></div>
+  <div class="destination-grid" id="destinationGrid"></div>
+</div></section>
+
+<section class="section soft" id="packages"><div class="container">
+  <div class="section-head"><div><span class="eyebrow">HANDPICKED FOR YOU</span><h2>Featured <em>getaways.</em></h2></div><p>Explore sample journeys and enquire to customise the dates, hotels and experiences.</p></div>
+  <div class="package-grid" id="packageGrid"></div>
+</div></section>
+
+<section class="offer-band"><div class="container offer-content"><div><span class="eyebrow light">A LITTLE INSPIRATION</span><h2>Your next adventure<br>is closer than <em>you think.</em></h2><p>Tell us what you're dreaming of. We'll help you shape the journey.</p></div><button class="btn btn-light" data-scroll="#booking">Plan my holiday ↗</button></div></section>
+
+<section class="section" id="services"><div class="container"><div class="section-head"><div><span class="eyebrow">TRAVEL, MADE SIMPLE</span><h2>Everything you need<br>for <em>the journey.</em></h2></div><p>One place to start planning your next escape. Choose a service and send us your requirements.</p></div>
+<div class="service-grid">
+  <article class="service-card"><span class="service-icon">✈</span><h3>Flight assistance</h3><p>Share your route and preferred dates. We'll help you explore flight options.</p><button class="inline-action" data-service="Flight assistance">Enquire about flights →</button></article>
+  <article class="service-card"><span class="service-icon">⌂</span><h3>Hotel stays</h3><p>Find a stay that fits your travel style, comfort and budget.</p><button class="inline-action" data-service="Hotel stays">Enquire about hotels →</button></article>
+  <article class="service-card"><span class="service-icon">◎</span><h3>Custom holidays</h3><p>Build a personalised itinerary around your interests and pace.</p><button class="inline-action" data-service="Custom holidays">Create my itinerary →</button></article>
+  <article class="service-card"><span class="service-icon">♧</span><h3>Group & family trips</h3><p>Bring everyone together with a trip planned around your group.</p><button class="inline-action" data-service="Group and family trips">Plan a group trip →</button></article>
+</div></div></section>
+
+<section class="section booking-section" id="booking"><div class="container booking-grid">
+  <div class="booking-copy"><span class="eyebrow light">LET'S START PLANNING</span><h2>Tell us about<br>your <em>dream trip.</em></h2><p>Fill in a few details and the LK Travels team can follow up with ideas and a personalised quote.</p><div class="booking-points"><span>✓ No-obligation enquiry</span><span>✓ Flexible trip planning</span><span>✓ Personalised recommendations</span></div></div>
+  <form class="booking-form" id="bookingForm">
+    <div class="form-title"><b>Plan your trip</b><span>Fields marked * are required</span></div>
+    <div class="form-grid">
+      <label>Full name *<input name="name" required placeholder="Your name"></label>
+      <label>Email address *<input type="email" name="email" required placeholder="you@example.com"></label>
+      <label>Phone / WhatsApp<input name="phone" type="tel" placeholder="+91"></label>
+      <label>Destination *<input name="destination" id="bookingDestination" required placeholder="Where would you like to go?"></label>
+      <label>Departure date<input name="date" id="travelDate" type="date"></label>
+      <label>Travellers<select name="travellers"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6+</option></select></label>
+      <label class="full">Travel style<select name="style"><option>Not sure yet</option><option>Relaxing beach holiday</option><option>Adventure and nature</option><option>Culture and sightseeing</option><option>Family holiday</option><option>Luxury escape</option><option>Honeymoon</option></select></label>
+      <label class="full">Anything else we should know?<textarea name="message" rows="3" placeholder="Budget, duration, special requests..."></textarea></label>
+    </div>
+    <button class="btn form-submit" type="submit">Send booking enquiry <span>→</span></button>
+    <p class="form-note">This sends an enquiry only — no reservation or payment is made online.</p>
+    <p class="form-status" id="bookingStatus" role="status"></p>
+  </form>
+</div></section>
+
+<section class="section soft" id="about"><div class="container about-grid"><div class="about-photo"><img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1100&q=85" alt="Peaceful lake surrounded by mountains"><span>THE WORLD IS YOURS TO EXPLORE</span></div><div class="about-copy"><span class="eyebrow">A BETTER WAY TO GET AWAY</span><h2>Travel is personal.<br>Planning should be <em>too.</em></h2><p>At LK Travels, we believe a great journey begins with listening. Whether you know exactly where you want to go or need a little inspiration, we're here to help you plan a trip that feels like yours.</p><p>Our goal is simple: make discovering the world feel exciting, clear and enjoyable.</p><button class="btn" data-scroll="#contact">Talk to our team ↗</button></div></div></section>
+
+<section class="section reviews" id="reviews"><div class="container"><div class="section-head"><div><span class="eyebrow">KIND WORDS</span><h2>Stories from <em>travellers.</em></h2></div><div class="review-controls"><button id="prevReview" aria-label="Previous review">←</button><button id="nextReview" aria-label="Next review">→</button></div></div><div class="review-card" id="reviewCard" aria-live="polite"></div><p class="review-disclaimer">Sample testimonial layout. Replace with genuine customer reviews before publishing.</p></div></section>
+
+<section class="section faq-section"><div class="container faq-grid"><div><span class="eyebrow">GOOD TO KNOW</span><h2>Frequently asked<br><em>questions.</em></h2><p>Can't find what you're looking for? Send us a message and we'll be happy to help.</p><a class="text-link" href="#contact">Contact LK Travels →</a></div><div class="faq-list" id="faqList"></div></div></section>
+
+<section class="contact-section" id="contact"><div class="container contact-grid"><div><span class="eyebrow light">WE'RE HERE TO HELP</span><h2>Let's make your<br>next trip <em>happen.</em></h2><p>Have a question or a destination in mind? Get in touch with LK Travels.</p><div class="contact-lines"><a href="mailto:hello@lktravels.com">✉ hello@lktravels.com</a><a href="tel:+910000000000">☎ +91 00000 00000</a><span>India · Serving travellers everywhere</span></div></div><div class="contact-box"><h3>Stay inspired</h3><p>Get in touch to discuss your travel plans and receive trip ideas.</p><a class="btn btn-light" href="#booking">Start an enquiry ↗</a><a class="whatsapp" id="whatsappLink" href="#" target="_blank" rel="noopener">Chat on WhatsApp ↗</a></div></div></section>
+</main>
+<footer><div class="container footer-main"><a class="brand footer-brand" href="#home"><span class="brand-icon">LK</span><span><b>LK TRAVELS</b><small>YOUR JOURNEY, OUR PASSION</small></span></a><p>Go places. Make memories. Come back changed.</p><div class="footer-links"><a href="#destinations">Destinations</a><a href="#packages">Packages</a><a href="#contact">Contact</a></div></div><div class="container footer-bottom"><span>© <span id="year"></span> LK Travels. All rights reserved.</span><span>TRAVEL WELL. LIVE FULLY.</span></div></footer>
+
+<dialog id="detailDialog" class="detail-dialog"><button class="dialog-close" id="dialogClose" aria-label="Close">×</button><div id="dialogContent"></div></dialog>
+<div class="toast" id="toast" role="status"></div>
+<button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+<script src="script.js"></script>
+</body></html>
